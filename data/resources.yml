@@ -59,3 +59,18 @@
   licence: CC BY 4.0
   url: https://ciencia-letras.github.io/kit-projeto-ia/
   updated: 2026-11-12
+
+- title:
+    en: "The next-word machine: how a language model writes"
+    pt: "A máquina de prever a próxima palavra: como um modelo de linguagem escreve"
+  description:
+    en: "Build a sentence word by word, see the probabilities behind each choice, play with temperature and see how text becomes tokens. A teaching resource on the fundamentals of generative AI for non-specialists."
+    pt: "Construa uma frase palavra a palavra, veja as probabilidades por trás de cada escolha, experimente a temperatura e veja como o texto se transforma em tokens. Um recurso pedagógico sobre os fundamentos da IA generativa para não especialistas."
+  type: tool
+  area: ai
+  courses: [iniciacao-chatgpt, genai-medicos, genai-enfermeiros, genai-farmaceuticos]
+  language: PT/EN
+  licence: MIT (code) · CC BY 4.0 (content)
+  url: https://ciencia-letras.github.io/next-word-machine/
+  updated: 2026-11-15
+  doi: 10.5281/zenodo.24243368
