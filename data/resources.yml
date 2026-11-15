@@ -58,7 +58,8 @@
   language: PT/EN
   licence: CC BY 4.0
   url: https://ciencia-letras.github.io/kit-projeto-ia/
-  updated: 2026-11-12
+  updated: 2026-11-15
+  doi: 10.5281/zenodo.24243385
 
 - title:
     en: "The next-word machine: how a language model writes"
