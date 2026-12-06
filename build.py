@@ -4,6 +4,7 @@
 Usage:  python build.py            -> writes the site to _site/
 Needs:  pip install pyyaml jinja2
 """
+import re
 import shutil
 import sys
 from datetime import date
@@ -65,6 +66,9 @@ def validate(d):
     check_bilingual(d["lines"], ("title", "text"), "lines.yml", errors)
     check_bilingual(d["news"], ("title",), "news.yml", errors)
     check_bilingual(d["team"], ("role",), "team.yml", errors)
+    for i, m in enumerate(d["team"], 1):
+        if m.get("orcid") and not re.fullmatch(r"\d{4}-\d{4}-\d{4}-\d{3}[\dX]", str(m["orcid"])):
+            errors.append(f"team.yml #{i}: orcid must look like 0000-0002-1825-0097 (no URL)")
     check_bilingual(d["partners"], ("text",), "partners.yml", errors)
     check_bilingual(d["courses"], ("title",), "courses.yml", errors)
     return errors

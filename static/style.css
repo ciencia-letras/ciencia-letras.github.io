@@ -217,6 +217,9 @@ svg.fill { fill: currentColor; stroke: none; }
 .person { display: flex; gap: 16px; align-items: flex-start; }
 .person h3 { font-size: 19px; margin: 2px 0 4px; }
 .person p { font-size: 14.5px; margin: 0; }
+.orcid { display: inline-flex; align-items: center; gap: 6px; margin-top: 6px; font-size: 13px; color: inherit; opacity: .8; text-decoration: none; }
+.orcid:hover { opacity: 1; text-decoration: underline; }
+.orcid svg { width: 16px; height: 16px; flex-shrink: 0; }
 .avatar { width: 54px; height: 54px; border-radius: 50%; color: #fff; display: inline-flex; align-items: center; justify-content: center; font: 700 17px/1 var(--font-title); flex-shrink: 0; }
 @media (max-width: 720px) { .grid-team { grid-template-columns: 1fr; } }
 
