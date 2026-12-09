@@ -90,3 +90,18 @@
   url: https://ciencia-letras.github.io/chatbot-training-settings/
   updated: 2026-12-09
   doi: 10.5281/zenodo.25018592
+
+- title:
+    en: "How chatbots evolved"
+    pt: "A evolução dos chatbots"
+  description:
+    en: "A map of how chatbots and the models behind them evolved since ChatGPT (2022): which company makes each chatbot, its closed and open models, and what each chatbot runs today, with official sources. Updated when the tools change."
+    pt: "Um mapa da evolução dos chatbots e dos modelos por trás deles desde o ChatGPT (2022): que empresa faz cada chatbot, os seus modelos fechados e abertos, e o que cada chatbot usa hoje, com fontes oficiais. Atualizado quando as ferramentas mudam."
+  type: tool
+  area: ai
+  courses: [iniciacao-chatgpt, genai-medicos, genai-enfermeiros, genai-farmaceuticos]
+  language: PT/EN
+  licence: MIT (code) · CC BY 4.0 (content)
+  url: https://ciencia-letras.github.io/chatbot-timeline/
+  updated: 2026-12-09
+  doi: 10.5281/zenodo.25018386
