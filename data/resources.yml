@@ -77,6 +77,21 @@
   doi: 10.5281/zenodo.24243368
 
 - title:
+    en: "Where to turn off training in each chatbot"
+    pt: "Onde desligar o treino em cada chatbot"
+  description:
+    en: "Where each chatbot (ChatGPT, Gemini, Copilot, Claude and Vibe) lets you stop your conversations being used to train its models, what the setting does and does not do, with official sources and the date each row was checked. Updated when the tools change."
+    pt: "Onde cada chatbot (ChatGPT, Gemini, Copilot, Claude e Vibe) deixa impedir que as conversas sirvam para treinar os modelos, o que a definição faz e não faz, com as fontes oficiais e a data em que cada linha foi verificada. Atualizada quando as ferramentas mudam."
+  type: tool
+  area: ai
+  courses: [iniciacao-chatgpt, genai-medicos, genai-enfermeiros, genai-farmaceuticos]
+  language: PT/EN
+  licence: MIT (code) · CC BY 4.0 (content)
+  url: https://ciencia-letras.github.io/chatbot-training-settings/
+  updated: 2026-12-09
+  doi: 10.5281/zenodo.25018592
+
+- title:
     en: "How chatbots evolved"
     pt: "A evolução dos chatbots"
   description:
